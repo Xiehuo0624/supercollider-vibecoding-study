@@ -10,3 +10,7 @@
 ## 使用
 
 在 SuperCollider IDE 中按目录内 README 的顺序求值：先 `startup.scd`（或 CV 配置），再加载合成器与音序，最后用 `mixer.scd` 起总控；结束用 `cleanup.scd`。
+
+## 许可证
+
+本仓库中作者拥有版权的代码及文档采用 [MIT](LICENSE) 许可。SuperCollider 及其他外部依赖仍适用各自的许可条款。
